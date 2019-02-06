@@ -13,7 +13,7 @@
 
 [[/images/duisquadradar/1.png|Screenshot]]
 
-2. Select the **client** tab at the top, then select **DUI - Squad Radar** in the dropdown list. The next time you open addon settings (probably while trying different settings), it will open this for you.
+2. Select the **client** tab at the top (*or server if you are in singleplayer*), then select **DUI - Squad Radar** in the dropdown list. The next time you open addon settings (probably while trying different settings), it will open this for you.
 
 This is where you change stuff. The exclamation marks highlights the more useful settings.
 
